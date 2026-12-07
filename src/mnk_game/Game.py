@@ -1,12 +1,13 @@
-m = None
-n = None
-k = None
+class Game:
+    m = None
+    n = None
+    k = None
 
-def checkMove():
-    return
+    def checkMove():
+        return
 
-def GameLoop():
-    return
+    def GameLoop():
+        return
 
-def GameStart():
-    return
+    def GameStart():
+        return
