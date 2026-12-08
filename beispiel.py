@@ -21,8 +21,11 @@ while winner is None:
         board.display()
         winner = board.winner()
 
-        if winner is not None:
+        if winner is not None or board.is_full():
             break
 
-print(f"The winner is player number {winner}!")
+if winner is not None:
+    print(f"The winner is player number {winner}!")
+else:
+    print("It's a draw!")
 

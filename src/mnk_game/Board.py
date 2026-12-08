@@ -116,5 +116,3 @@ class Board:
 
     def is_full(self):
         return not np.any(self.array == 0)
-
-                    
