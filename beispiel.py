@@ -1,4 +1,4 @@
-from Board import Board
+from mnk_game.Board import Board
 
 board = Board(5, 5, 4)
 
